@@ -1,0 +1,25 @@
+schedule:
+  hour: 8
+  minute: 30
+  timezone: Asia/Seoul
+
+collection:
+  api_base_url: https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1
+  api_timeout_sec: 30
+  retry_count: 3
+  per_page: 100
+  closing_soon_days: 3
+
+report:
+  max_chars: 6000
+  model: gpt-4o-mini
+  temperature: 0.7
+
+excel:
+  sheets:
+    - name: 신규 공고
+      filter: new
+    - name: 접수 중
+      filter: active
+    - name: 마감 임박
+      filter: closing_soon

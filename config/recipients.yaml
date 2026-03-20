@@ -1,0 +1,12 @@
+email:
+  - name: 대현(네이버)
+    address: dayhyub@naver.com
+  - name: 대현(지메일)
+    address: skdaehyub@gmail.com
+
+slack:
+  channel: "#housing-alert"
+  mention: "@here"
+
+kakao:
+  enabled: true
